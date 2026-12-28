@@ -1,0 +1,10 @@
+# Verified with Python 3.12 on Linux (CPU). torch from PyPI on Linux is the CUDA build;
+# on a CPU-only machine it still runs, or install the CPU wheel from pytorch.org instead.
+fastbook==0.0.29
+fastai==2.9.12
+fastcore==2.3.46
+torch==2.16.0
+torchvision==0.29.2
+ipywidgets==7.8.5
+nbconvert==7.18.0
+ipykernel==7.4.0

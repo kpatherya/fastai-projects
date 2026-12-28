@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+__pycache__/
+# Created by bear_classifier.ipynb
+bears/
+images/
+export.pkl
